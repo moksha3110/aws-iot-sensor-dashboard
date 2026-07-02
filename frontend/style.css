@@ -1,0 +1,218 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:linear-gradient(135deg,#1e3c72,#2a5298);
+
+    min-height:100vh;
+
+    padding:40px;
+}
+
+.container{
+
+    max-width:1200px;
+    margin:auto;
+
+}
+
+.header{
+
+    text-align:center;
+    color:white;
+    margin-bottom:40px;
+
+}
+
+.header h1{
+
+    font-size:42px;
+    margin-bottom:8px;
+
+}
+
+.header p{
+
+    font-size:18px;
+    opacity:.8;
+
+}
+
+.cards{
+
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+
+    margin-bottom:40px;
+
+}
+
+.card{
+
+    width:320px;
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    text-align:center;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.25);
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.icon{
+
+    font-size:45px;
+    margin-bottom:15px;
+
+}
+
+.card h3{
+
+    color:#666;
+    font-size:22px;
+    margin-bottom:15px;
+
+}
+
+.card h2{
+
+    font-size:40px;
+    color:#1e3c72;
+
+}
+
+.temperature{
+
+    border-top:8px solid #ff6b6b;
+
+}
+
+.humidity{
+
+    border-top:8px solid #4dabf7;
+
+}
+
+.table-box{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.25);
+
+}
+
+.table-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:20px;
+
+}
+
+.table-header h2{
+
+    color:#1e3c72;
+
+}
+
+#lastUpdated{
+
+    color:green;
+
+    font-weight:600;
+
+}
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+th{
+
+    background:#1e3c72;
+
+    color:white;
+
+    padding:15px;
+
+    font-size:17px;
+
+}
+
+td{
+
+    padding:14px;
+
+    text-align:center;
+
+    border-bottom:1px solid #ddd;
+
+}
+
+tr:hover{
+
+    background:#eef5ff;
+
+}
+
+tbody tr:nth-child(even){
+
+    background:#f8f9fa;
+
+}
+
+@media(max-width:768px){
+
+.cards{
+
+flex-direction:column;
+align-items:center;
+
+}
+
+.table-header{
+
+flex-direction:column;
+gap:10px;
+
+}
+
+table{
+
+font-size:13px;
+
+}
+
+}
