@@ -9,7 +9,8 @@ The project demonstrates a complete serverless IoT data pipeline using AWS Lambd
 
 ## 📸 Dashboard
 
-(Add your dashboard screenshot here)
+<img width="2846" height="1524" alt="image" src="https://github.com/user-attachments/assets/94755968-9b8d-4a21-90a9-9d915cd9068b" />
+
 
 ---
 
@@ -277,23 +278,28 @@ git clone https://github.com/yourusername/IoT-Sensor-Dashboard.git
 
 ### Dashboard
 
-(Add dashboard screenshot)
+<img width="2846" height="1524" alt="image" src="https://github.com/user-attachments/assets/3883124f-ffdb-411c-8662-e131344526ce" />
+
 
 ### AWS Architecture
 
-(Add architecture screenshot)
+<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/c65ff600-f593-44e4-889b-c7a66cb29add" />
+
 
 ### Lambda Functions
 
-(Add screenshot)
+<img width="2864" height="1206" alt="image" src="https://github.com/user-attachments/assets/acbb3a84-2f2b-48b0-84ef-4c745420243b" />
+
 
 ### EventBridge Scheduler
 
-(Add screenshot)
+<img width="2324" height="786" alt="image" src="https://github.com/user-attachments/assets/e8d29ba3-59e0-4215-ab80-5783fbcaf85b" />
+
 
 ### API Gateway
 
-(Add screenshot)
+<img width="2264" height="528" alt="image" src="https://github.com/user-attachments/assets/3c2fd91c-fcee-45a1-b01f-f408aef01c60" />
+
 
 ---
 
@@ -307,7 +313,6 @@ Cloud Computing | AWS | Full Stack Development
 
 GitHub: https://github.com/moksha3110
 
-LinkedIn: (Add your LinkedIn profile)
 
 ---
 
